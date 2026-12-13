@@ -1,0 +1,21 @@
+PROYECTO: EcoReto
+
+NOMBRE DEL PROYECTO:
+EcoReto: Sistema de registro y clasificación de residuos reciclables.
+
+Nombre: Paola Andréa Guerrero Castro
+Correo electrónico: paguerrero@unal.edu.co
+
+DESCRIPCIÓN DEL PROYECTO:
+EcoReto es una aplicación de consola desarrollada en C++ que permite registrar, 
+clasificar y consultar residuos reciclables. El programa facilita el seguimiento 
+de los materiales recolectados, genera estadísticas sobre las cantidades registradas 
+y asigna puntos ecológicos simbólicos según el tipo y la cantidad de material reciclado.
+
+FUNCIONALIDADES:
+1. Registrar residuos por nombre, categoría y cantidad en kilogramos.
+2. Consultar los residuos registrados.
+3. Buscar residuos por nombre.
+4. Mostrar estadísticas de recolección.
+5. Consultar los puntos ecológicos acumulados.
+6. Guardar y recuperar registros mediante archivos de texto.
