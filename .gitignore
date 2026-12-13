@@ -1,0 +1,9 @@
+# Archivos ejecutables
+EcoReto
+a.out
+
+# Datos generados por el programa
+residuos.txt
+
+# Archivos del sistema
+.DS_Store
